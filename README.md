@@ -49,7 +49,6 @@ I work with FastAPI, LangGraph and AWS. I've shipped production RAG chatbots, a 
 | **Akili AI** *(private)* | Multi-tenant AI agent automation platform: LLM for language tasks, rules for decisions, tenant isolation (Postgres RLS, RBAC, JWT) and an audit log | TypeScript, NestJS, Next.js, Postgres, Docker |
 | **Smart Apply** *(private)* | Job-tracking platform: async ETL ingests 120+ listings a day (66% faster than sync) and a dual scoring engine (rules + TF-IDF) ranks job-resume fit | FastAPI, Next.js, AWS (EC2, RDS, S3, SES) |
 | **Farsight** *(private)* | RAG chatbot: ingestion, chunking, embeddings and grounded answers over FastAPI | Python, ChromaDB, Gemini |
-| **[ECommerce-BE-FastApi](https://github.com/Harsh-4002/ECommerce-BE-FastApi-)** | E-commerce backend with JWT and API-key security | FastAPI, SQLAlchemy |
 
 ## Shipped products
 
