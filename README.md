@@ -6,7 +6,7 @@ I work with FastAPI, LangGraph and AWS. I've shipped production RAG chatbots, a 
 
 📍 Noida, India · 💼 AI Engineer @ AppNexus Technology · 🎓 BCA, Dayanand Academy of Management Studies (CSJMU)
 
-🟢 **Open to AI/ML Engineer, GenAI Engineer and Data Engineer roles**
+🟢 **Open to AI Engineer, GenAI Engineer and Data Engineer roles**
 
 [LinkedIn](https://www.linkedin.com/in/hk-gupta/) · [Portfolio](https://harsh-4002.github.io)
 
