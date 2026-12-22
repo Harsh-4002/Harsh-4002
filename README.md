@@ -8,7 +8,7 @@ I work with FastAPI, LangGraph and AWS. I've shipped production RAG chatbots, a 
 
 🟢 **Open to AI Engineer, GenAI Engineer and Data Engineer roles**
 
-[LinkedIn](https://www.linkedin.com/in/hk-gupta/) · [Portfolio](https://harsh-4002.github.io)
+[LinkedIn](https://www.linkedin.com/in/hk-gupta/)
 
 ---
 
