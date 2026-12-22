@@ -48,7 +48,7 @@ I work with FastAPI, LangGraph and AWS. I've shipped production RAG chatbots, a 
 | **[Face-Recognition-Ai](https://github.com/Harsh-4002/Face-Recognition-Ai)** | Face detection, embedding and identity verification API | FastAPI, InsightFace |
 | **Akili AI** *(private)* | Multi-tenant AI agent automation platform: LLM for language tasks, rules for decisions, tenant isolation (Postgres RLS, RBAC, JWT) and an audit log | TypeScript, NestJS, Next.js, Postgres, Docker |
 | **Smart Apply** *(private)* | Job-tracking platform: async ETL ingests 120+ listings a day (66% faster than sync) and a dual scoring engine (rules + TF-IDF) ranks job-resume fit | FastAPI, Next.js, AWS (EC2, RDS, S3, SES) |
-| **Farsight** *(private)* | RAG chatbot: ingestion, chunking, embeddings and grounded answers over FastAPI | Python, ChromaDB, Gemini |
+| **[Farsight](https://github.com/Harsh-4002/farsight-chatbot)**| RAG chatbot: ingestion, chunking, embeddings and grounded answers over FastAPI | Python, ChromaDB, Gemini |
 
 ## Shipped products
 
