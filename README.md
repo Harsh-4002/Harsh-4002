@@ -53,7 +53,7 @@ I work with FastAPI, LangGraph and AWS. I've shipped production RAG chatbots, a 
 ## Shipped products
 
 - 🐱 **Cat Warriors: Zombie War** on [Google Play](https://lnkd.in/giQwspsS): 30 levels, 15 cats, built in Godot
-- 💥 **Crash Drop: Block Smash** on Google Play: a physics puzzle with 1,000 levels
+- 💥 **Crash Drop: Block Smash** on [Google Play](https://play.google.com/store/apps/details?id=com.crashdrop.game&pcampaignid=web_share): a physics puzzle with 1,000 levels
 - 📄 **[Easy Documents](https://play.google.com/store/apps/details?id=com.pando.easydocuments)** on Google Play: a PDF toolkit (merge, split, convert) built with Kotlin MVVM
 
 ## Tech stack
